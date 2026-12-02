@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій перший репозиторій</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+    }
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Привіт, GitHub!</h1>
+  <p>Це проста тестова сторінка для нашого репозиторію.</p>
+
+  <h2>Що далі:</h2>
+  <ul>
+    <li>Зберегти файл як <code>index.html</code></li>
+    <li>Зробити <code>git add .</code> та <code>git commit</code></li>
+    <li>Відправити на GitHub через <code>git push</code></li>
+  </ul>
+
+  <button id="btn">Натисни мене</button>
+  <p id="message"></p>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const message = document.getElementById("message");
+
+    btn.addEventListener("click", () => {
+      message.textContent = "Кнопка працює! Код готовий до відправки на GitHub.";
+    });
+  </script>
+</body>
+</html>
